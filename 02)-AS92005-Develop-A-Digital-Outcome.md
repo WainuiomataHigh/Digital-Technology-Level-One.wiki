@@ -1,4 +1,4 @@
-# Assessment 1.2C - Auahatanga: showcasing your creativity {#assessment-1.2c---auahatanga-showcasing-your-creativity}
+# Assessment 1.2C - Auahatanga: showcasing your creativity
 
 | Standard name   | Develop a digital technologies outcome |         |     |
 |-----------------|----------------------------------------|---------|-----|
