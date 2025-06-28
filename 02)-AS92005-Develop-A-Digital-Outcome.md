@@ -139,5 +139,4 @@ teacher is added as a collaborator to the repository.
 
 # STANDARD
 
-Test
 
