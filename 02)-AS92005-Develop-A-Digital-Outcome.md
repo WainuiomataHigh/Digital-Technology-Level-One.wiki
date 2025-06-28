@@ -115,7 +115,7 @@ teacher is added as a collaborator to the repository.
 | 4 weeks | Designing and developing the outcome                    |
 
 # Student Resources
-
+|           |                                                |                                                                  |
 |-----------|------------------------------------------------|------------------------------------------------------------------|
 | GitHub    | [www.github.com](https://www.github.com)       | Project management, Version Control, File repository for hand in |
 | CodeHS    | [www.codehs.com](https://www.codehs.com)       | IDE -- HTML/CSS/JavaScript (web), Python (programming)           |
