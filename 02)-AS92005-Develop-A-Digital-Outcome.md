@@ -139,6 +139,6 @@ teacher is added as a collaborator to the repository.
 
 # STANDARD
 
-[[AS92005 Standard | /Standards/92005/as92005 (1).pdf]]
+[[AS92005 Standard |[ /Standards/92005/as92005 (1).pdf]](https://github.com/WainuiomataHigh/Digital-Technology-Level-One/tree/main/Standards/92005)]
 
 
