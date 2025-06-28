@@ -116,7 +116,7 @@ teacher is added as a collaborator to the repository.
 
 # Student Resources
 
-| GitHub    | [ww.github.ccom](https://www.github.ccom)      | Project management, Version Control, File repository for hand in |
+| GitHub    | [www.github.com](https://www.github.com)       | Project management, Version Control, File repository for hand in |
 |-----------|------------------------------------------------|------------------------------------------------------------------|
 | CodeHS    | [www.codehs.com](https://www.codehs.com)       | IDE -- HTML/CSS/JavaScript (web), Python (programming)           |
 | W3Schools | [www.w3schools.com](https://www.w3schools.com) | Tutorials and validators                                         |
@@ -137,5 +137,7 @@ teacher is added as a collaborator to the repository.
   filenames that follow standards and conventions.
 
 
+# STANDARD
 
+Test
 
