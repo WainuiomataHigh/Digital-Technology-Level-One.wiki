@@ -139,6 +139,6 @@ teacher is added as a collaborator to the repository.
 
 # STANDARD
 
-[[Standard|Standards/92005/as92005 (1).pdf]]
+[Standard|Standards/92005/as92005 (1).pdf]
 
 
